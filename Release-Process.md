@@ -6,7 +6,7 @@ The process is currently quite simple and requires write access to the project's
 
 ## Version and Tag the release
 
-* Commit a changed configure.ac with the new version number
+* Commit a changed version.m4 with the new version number
   (ex. 0.1.0)
 
 * Test locally with "make test" that everything builds fine
