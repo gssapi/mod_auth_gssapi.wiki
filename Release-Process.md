@@ -22,7 +22,7 @@ The process is currently quite simple and requires write access to the project's
 ## Create a release tarball and SHA hash
 
 * Run the following commands (on a git clean tree, please):
-> autoreconf -f -i && ./configure && make dist && make distcheck
+> autoreconf -f -i && ./configure && make distcheck
 
   ... will generate a tarball named like: mod_auth_gssapi-0.1.0.tar.gz
 > sha512sum mod_auth_gssapi-0.1.0.tar.gz > mod_auth_gssapi-0.1.0.tar.gz.sha512sum.txt
